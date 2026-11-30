@@ -16,7 +16,11 @@ TODO.
 
 ### Milestone 2
 #### Report 1
-TODO.
+1. To: chezz_
+It seems everything works fine, the there are four animations states, the checklists checks off the required items, and I can't double jump. However, one thing I noticed is that the moment I kick an object, it disappears. Instead, it should be moved by the force of the kick instead of just being deleted.
+
+2. To: Brennan Roylo
+When playing the game, I didn't see any bugs or any of the sort. However, I did noticed the timer on the top right flickers into it's position the moment I press start.
 
 #### Report 2
 TODO.
