@@ -1,7 +1,7 @@
 # GDIM 31 Final: 2D
 ## Devlogs
 ### Milestone 1
-TODO.
+One technical problem that I accidently overlooked was when I noticed that UI for the checklist wasn't showing up and I was given an error (ArgumentException: The Object you want to instantiate is null.) I've checked to code to see if there were any errors but the code said there were no issue found. Still, I searched around to see if I miss anything that caused this error. I was looking through HUD class until I saw  [SerializeField] private ChecklistItemUI _checklistItemPrefab; in which I realized that I completely forgot to create a prefab for the UI with the required game objects. So, I created a prefab called "CheckListItem", and gave it the CheckListItem script. Then added two children game objects to it, one containing the image for the checklist box and the other with the food items so I can move them around. After, I added the prefab into Hub script in the HUD gameobject. Finally, I pressed play and the error was no longer there and I could finally see the checklist.
 
 ### Milestone 2
 TODO.
