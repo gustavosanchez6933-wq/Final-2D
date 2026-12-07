@@ -10,6 +10,7 @@ One technical problem that occurred when I was coding was when I kept getting an
 ### Milestone 1
 #### Report 1
 1. To: chezz_
+
 It seems everything works fine, the there are four animations states, the checklists checks off the required items, and I can't double jump. However, one thing I noticed is that the moment I kick an object, it disappears. Instead, it should be moved by the force of the kick instead of just being deleted.
 
 #### Report 2
