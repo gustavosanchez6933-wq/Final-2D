@@ -15,15 +15,18 @@ It seems everything works fine, the there are four animations states, the checkl
 
 #### Report 2
 2. To: Brennan Roylo
+
 When playing the game, I didn't see any bugs or any of the sort. However, I did noticed the timer on the top right flickers into it's position the moment I press start.
 
 ### Milestone 2
 #### Report 1
 1. To: dylan l
+
 The game follows everything in the rubric. The only problems that I have noticed is that the points are increasing by 2 for every rarity and that I jump again if jump up towards a platform directly below.
 
 #### Report 2
 2. To: Muphone.
+
 I've noticed that sometimes I get stuck on the bottom area as if there is an invisible wall. However, by going towards the other direction and back it goes away. Other than that, everything else works
 
 ## Open-Source Assets
