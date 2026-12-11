@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - Ground
+  - Platform
   layers:
   - Default
   - TransparentFX
@@ -39,11 +40,12 @@ TagManager:
   - 
   - 
   m_SortingLayers:
-  - name: Default
-    uniqueID: 0
-    locked: 0
   - name: Particles
     uniqueID: 2887954325
     locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
   m_RenderingLayers:
   - Default
+  m_MigratedRenderPipelines: []

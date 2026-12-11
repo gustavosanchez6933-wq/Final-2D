@@ -1,7 +1,196 @@
 fileFormatVersion: 2
-guid: 253ed09bb25944b8088022a57fb80ee9
+guid: 03822b9adf3894162aa209fcee96de24
 TextureImporter:
-  internalIDToNameTable: []
+  internalIDToNameTable:
+  - first:
+      213: 7928624671666114862
+    second: cat_fighter_updated_0
+  - first:
+      213: 6273180397017853670
+    second: cat_fighter_updated_1
+  - first:
+      213: -3264231662925968112
+    second: cat_fighter_updated_2
+  - first:
+      213: 4512302515260539533
+    second: cat_fighter_updated_3
+  - first:
+      213: 8532949621997742319
+    second: cat_fighter_updated_4
+  - first:
+      213: 7505445271287996668
+    second: cat_fighter_updated_5
+  - first:
+      213: -1233364719833264465
+    second: cat_fighter_updated_6
+  - first:
+      213: -7301018348856016266
+    second: cat_fighter_updated_7
+  - first:
+      213: -4727685973102535443
+    second: cat_fighter_updated_8
+  - first:
+      213: 3487936111999082937
+    second: cat_fighter_updated_9
+  - first:
+      213: -4411970383515766776
+    second: cat_fighter_updated_10
+  - first:
+      213: 5188143789535923953
+    second: cat_fighter_updated_11
+  - first:
+      213: -6518805592546128382
+    second: cat_fighter_updated_12
+  - first:
+      213: -5283862685104980754
+    second: cat_fighter_updated_13
+  - first:
+      213: 6906977249526298169
+    second: cat_fighter_updated_14
+  - first:
+      213: 7345066049337132908
+    second: cat_fighter_updated_15
+  - first:
+      213: -961691283634793441
+    second: cat_fighter_updated_16
+  - first:
+      213: 71883968252828500
+    second: cat_fighter_updated_17
+  - first:
+      213: 2612601826636135145
+    second: cat_fighter_updated_18
+  - first:
+      213: -680616017320357113
+    second: cat_fighter_updated_19
+  - first:
+      213: 5405765303886572928
+    second: cat_fighter_updated_20
+  - first:
+      213: -8445228184987307986
+    second: cat_fighter_updated_21
+  - first:
+      213: -5097101682895550845
+    second: cat_fighter_updated_22
+  - first:
+      213: 5289840829411230163
+    second: cat_fighter_updated_23
+  - first:
+      213: 5158417343430387871
+    second: cat_fighter_updated_24
+  - first:
+      213: -188789830560280715
+    second: cat_fighter_updated_25
+  - first:
+      213: 5708905787271216468
+    second: cat_fighter_updated_26
+  - first:
+      213: 8739910662875375265
+    second: cat_fighter_updated_27
+  - first:
+      213: 6456637005565552096
+    second: cat_fighter_updated_28
+  - first:
+      213: 5306341808663129904
+    second: cat_fighter_updated_29
+  - first:
+      213: 7594954731647095846
+    second: cat_fighter_updated_30
+  - first:
+      213: 4639794776480810455
+    second: cat_fighter_updated_31
+  - first:
+      213: -8151497501630203277
+    second: cat_fighter_updated_32
+  - first:
+      213: 3678997540321149332
+    second: cat_fighter_updated_33
+  - first:
+      213: -1446351146733336801
+    second: cat_fighter_updated_34
+  - first:
+      213: 6713505553244178935
+    second: cat_fighter_updated_35
+  - first:
+      213: -5194132359004316650
+    second: cat_fighter_updated_36
+  - first:
+      213: -5873599204917977249
+    second: cat_fighter_updated_37
+  - first:
+      213: 9104883628793064680
+    second: cat_fighter_updated_38
+  - first:
+      213: 7939103405052859883
+    second: cat_fighter_updated_39
+  - first:
+      213: 2029016883497953130
+    second: cat_fighter_updated_40
+  - first:
+      213: 735560713012542677
+    second: cat_fighter_updated_41
+  - first:
+      213: -2751432301460505531
+    second: cat_fighter_updated_42
+  - first:
+      213: -5147694525351300386
+    second: cat_fighter_updated_43
+  - first:
+      213: -4243969316418642412
+    second: cat_fighter_updated_44
+  - first:
+      213: 4750115757147220870
+    second: cat_fighter_updated_45
+  - first:
+      213: 7630142070720501007
+    second: cat_fighter_updated_46
+  - first:
+      213: 1895482825964166325
+    second: cat_fighter_updated_47
+  - first:
+      213: -1363719082845596318
+    second: cat_fighter_updated_48
+  - first:
+      213: -8300632605164112788
+    second: cat_fighter_updated_49
+  - first:
+      213: -1478203477110927108
+    second: cat_fighter_updated_50
+  - first:
+      213: -2388108427775002406
+    second: cat_fighter_updated_51
+  - first:
+      213: 1134431444377262732
+    second: cat_fighter_updated_52
+  - first:
+      213: 4485913837573515864
+    second: cat_fighter_updated_53
+  - first:
+      213: -2153817722629353737
+    second: cat_fighter_updated_54
+  - first:
+      213: 1473529027139027993
+    second: cat_fighter_updated_55
+  - first:
+      213: -1039041672516802975
+    second: cat_fighter_updated_56
+  - first:
+      213: -4369021579023251233
+    second: cat_fighter_updated_57
+  - first:
+      213: 3085340265382796717
+    second: cat_fighter_updated_58
+  - first:
+      213: -4509207546946765873
+    second: cat_fighter_updated_59
+  - first:
+      213: 4015290468481346828
+    second: cat_fighter_updated_60
+  - first:
+      213: 2034497021823234826
+    second: cat_fighter_updated_61
+  - first:
+      213: -4773308915596213092
+    second: cat_fighter_updated_62
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -48,7 +237,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 16
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -67,7 +256,7 @@ TextureImporter:
   swizzle: 50462976
   cookieLightType: 0
   platformSettings:
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -80,8 +269,21 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
@@ -100,19 +302,20 @@ TextureImporter:
       name: cat_fighter_updated_0
       rect:
         serializedVersion: 2
-        x: 14
-        y: 460
-        width: 18
-        height: 29
+        x: 13
+        y: 459
+        width: 20
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 9ad415db2732d4cf2939c913549d3908
-      internalID: -1063133488
+      spriteID: e219e089122280e60800000000000000
+      internalID: 7928624671666114862
       vertices: []
       indices: 
       edges: []
@@ -121,19 +324,20 @@ TextureImporter:
       name: cat_fighter_updated_1
       rect:
         serializedVersion: 2
-        x: 64
-        y: 460
-        width: 16
-        height: 29
+        x: 63
+        y: 459
+        width: 18
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 545e4371a901e4b76815ceb6b8d801ad
-      internalID: 817525774
+      spriteID: 6ee61389550de0750800000000000000
+      internalID: 6273180397017853670
       vertices: []
       indices: 
       edges: []
@@ -142,82 +346,86 @@ TextureImporter:
       name: cat_fighter_updated_2
       rect:
         serializedVersion: 2
-        x: 113
-        y: 460
-        width: 17
-        height: 29
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: dd18cd94b413d4d44b3897b30be28554
-      internalID: 1706782038
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: cat_walk_1
-      rect:
-        serializedVersion: 2
-        x: 165
-        y: 460
-        width: 17
-        height: 30
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: dc315d009050448f380320c6cfbd4300
-      internalID: 1478358011
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: cat_walk_2
-      rect:
-        serializedVersion: 2
-        x: 214
+        x: 112
         y: 459
-        width: 18
-        height: 29
+        width: 19
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 8a3191355fb46486fa21366f21f14d38
-      internalID: 376300268
+      spriteID: 01d07b2e89e13b2d0800000000000000
+      internalID: -3264231662925968112
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: cat_walk_3
+      name: cat_fighter_updated_3
       rect:
         serializedVersion: 2
-        x: 264
-        y: 460
-        width: 17
-        height: 27
+        x: 164
+        y: 459
+        width: 19
+        height: 32
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 060a4e61f778f4d4d82927e3b6ee48c3
-      internalID: -67948563
+      spriteID: d82c43dfa3bee9e30800000000000000
+      internalID: 4512302515260539533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_fighter_updated_4
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 459
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8aa71c8702b6670800000000000000
+      internalID: 8532949621997742319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_fighter_updated_5
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 459
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0a14c65b2b82860800000000000000
+      internalID: 7505445271287996668
       vertices: []
       indices: 
       edges: []
@@ -226,40 +434,42 @@ TextureImporter:
       name: cat_fighter_updated_6
       rect:
         serializedVersion: 2
-        x: 314
-        y: 460
-        width: 15
-        height: 26
+        x: 313
+        y: 459
+        width: 17
+        height: 28
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 70519243e34814cb1b9836ae35d55a3e
-      internalID: 430903043
+      spriteID: faec6db625532eee0800000000000000
+      internalID: -1233364719833264465
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: cat_jumping
+      name: cat_fighter_updated_7
       rect:
         serializedVersion: 2
-        x: 364
-        y: 462
-        width: 16
-        height: 27
+        x: 363
+        y: 461
+        width: 18
+        height: 29
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 6d264cbd3b0e34cd5bc4bab726df5144
-      internalID: -134689554
+      spriteID: 67204d18e729daa90800000000000000
+      internalID: -7301018348856016266
       vertices: []
       indices: 
       edges: []
@@ -268,19 +478,20 @@ TextureImporter:
       name: cat_fighter_updated_8
       rect:
         serializedVersion: 2
-        x: 412
-        y: 462
-        width: 23
-        height: 28
+        x: 411
+        y: 461
+        width: 25
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 118edfce6102a4654bc19415f7696e69
-      internalID: 1732786496
+      spriteID: dec50a3e7a2e36eb0800000000000000
+      internalID: -4727685973102535443
       vertices: []
       indices: 
       edges: []
@@ -289,19 +500,20 @@ TextureImporter:
       name: cat_fighter_updated_9
       rect:
         serializedVersion: 2
-        x: 464
-        y: 463
-        width: 21
-        height: 27
+        x: 463
+        y: 462
+        width: 23
+        height: 29
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: b9c845e80c78b4857b67707d5bd2c471
-      internalID: 1778590561
+      spriteID: 9b166faf963a76030800000000000000
+      internalID: 3487936111999082937
       vertices: []
       indices: 
       edges: []
@@ -310,19 +522,20 @@ TextureImporter:
       name: cat_fighter_updated_10
       rect:
         serializedVersion: 2
-        x: 14
-        y: 410
-        width: 16
-        height: 28
+        x: 13
+        y: 409
+        width: 18
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: d598ad895944f4ac4805f5b3b1276ae7
-      internalID: -109198397
+      spriteID: 800bff2df4885c2c0800000000000000
+      internalID: -4411970383515766776
       vertices: []
       indices: 
       edges: []
@@ -331,19 +544,20 @@ TextureImporter:
       name: cat_fighter_updated_11
       rect:
         serializedVersion: 2
-        x: 64
-        y: 410
-        width: 16
-        height: 27
+        x: 63
+        y: 409
+        width: 18
+        height: 29
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: b0136bbd8cd304f05b6c92c4591b7c7e
-      internalID: 1176388035
+      spriteID: 1fe00f2e94dfff740800000000000000
+      internalID: 5188143789535923953
       vertices: []
       indices: 
       edges: []
@@ -352,19 +566,20 @@ TextureImporter:
       name: cat_fighter_updated_12
       rect:
         serializedVersion: 2
-        x: 114
-        y: 410
-        width: 16
-        height: 27
+        x: 113
+        y: 409
+        width: 18
+        height: 29
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 186f7d897b4824f63b8b489013d02396
-      internalID: 1148029052
+      spriteID: 20e45780adc8885a0800000000000000
+      internalID: -6518805592546128382
       vertices: []
       indices: 
       edges: []
@@ -373,19 +588,20 @@ TextureImporter:
       name: cat_fighter_updated_13
       rect:
         serializedVersion: 2
-        x: 164
-        y: 410
-        width: 17
-        height: 27
+        x: 163
+        y: 409
+        width: 19
+        height: 29
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 7cd30234f07e14334a3d9c15b22181cb
-      internalID: 1416488843
+      spriteID: eec306c02e2fba6b0800000000000000
+      internalID: -5283862685104980754
       vertices: []
       indices: 
       edges: []
@@ -394,19 +610,20 @@ TextureImporter:
       name: cat_fighter_updated_14
       rect:
         serializedVersion: 2
-        x: 214
-        y: 410
-        width: 36
-        height: 28
+        x: 213
+        y: 409
+        width: 38
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: db47a1813c18141dba0caefb9603e4a9
-      internalID: -735911796
+      spriteID: 93638b5b6338adf50800000000000000
+      internalID: 6906977249526298169
       vertices: []
       indices: 
       edges: []
@@ -415,19 +632,20 @@ TextureImporter:
       name: cat_fighter_updated_15
       rect:
         serializedVersion: 2
-        x: 265
-        y: 410
-        width: 35
-        height: 28
+        x: 264
+        y: 409
+        width: 37
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 2314e17f0e8854adaae2b6ad068cd9ad
-      internalID: -1841226168
+      spriteID: c678582f7aaeee560800000000000000
+      internalID: 7345066049337132908
       vertices: []
       indices: 
       edges: []
@@ -436,19 +654,20 @@ TextureImporter:
       name: cat_fighter_updated_16
       rect:
         serializedVersion: 2
-        x: 314
-        y: 410
-        width: 15
-        height: 29
+        x: 313
+        y: 409
+        width: 17
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 7d5f8dd147fd942ff8500aeeaac4775d
-      internalID: 464282950
+      spriteID: f14db5f6fd267a2f0800000000000000
+      internalID: -961691283634793441
       vertices: []
       indices: 
       edges: []
@@ -457,19 +676,20 @@ TextureImporter:
       name: cat_fighter_updated_17
       rect:
         serializedVersion: 2
-        x: 364
-        y: 410
-        width: 15
-        height: 29
+        x: 363
+        y: 409
+        width: 17
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 2b3af2e49d6aa43e1b075937e43b6a33
-      internalID: -1140167552
+      spriteID: 45b51c896126ff000800000000000000
+      internalID: 71883968252828500
       vertices: []
       indices: 
       edges: []
@@ -478,19 +698,20 @@ TextureImporter:
       name: cat_fighter_updated_18
       rect:
         serializedVersion: 2
-        x: 412
-        y: 410
-        width: 34
-        height: 28
+        x: 411
+        y: 409
+        width: 36
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 220cf8197757e4a5f8d3b49a6c429f0c
-      internalID: 1889013224
+      spriteID: 9eafe28e483d14420800000000000000
+      internalID: 2612601826636135145
       vertices: []
       indices: 
       edges: []
@@ -499,19 +720,20 @@ TextureImporter:
       name: cat_fighter_updated_19
       rect:
         serializedVersion: 2
-        x: 463
-        y: 410
-        width: 24
-        height: 28
+        x: 462
+        y: 409
+        width: 26
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 6e6137cf6397e4279bd3ba88737c40c0
-      internalID: -97227846
+      spriteID: 703dd2b9657fd86f0800000000000000
+      internalID: -680616017320357113
       vertices: []
       indices: 
       edges: []
@@ -520,19 +742,20 @@ TextureImporter:
       name: cat_fighter_updated_20
       rect:
         serializedVersion: 2
-        x: 488
-        y: 412
-        width: 10
-        height: 12
+        x: 487
+        y: 411
+        width: 12
+        height: 14
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: ca04b0412eb0f468e848a2b016df99dc
-      internalID: 753433801
+      spriteID: 08d6a4527e2250b40800000000000000
+      internalID: 5405765303886572928
       vertices: []
       indices: 
       edges: []
@@ -541,19 +764,20 @@ TextureImporter:
       name: cat_fighter_updated_21
       rect:
         serializedVersion: 2
-        x: 14
-        y: 360
-        width: 18
-        height: 28
+        x: 13
+        y: 359
+        width: 20
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: bc35fbed3a85842ee98e6c7aa2aade3b
-      internalID: -529921968
+      spriteID: e20f6b2e5b58cca80800000000000000
+      internalID: -8445228184987307986
       vertices: []
       indices: 
       edges: []
@@ -562,19 +786,20 @@ TextureImporter:
       name: cat_fighter_updated_22
       rect:
         serializedVersion: 2
-        x: 64
-        y: 360
-        width: 18
-        height: 30
+        x: 63
+        y: 359
+        width: 20
+        height: 32
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 6c412b1c24c0d42d2abdad113361856b
-      internalID: -1661095851
+      spriteID: 38607f666057349b0800000000000000
+      internalID: -5097101682895550845
       vertices: []
       indices: 
       edges: []
@@ -583,19 +808,20 @@ TextureImporter:
       name: cat_fighter_updated_23
       rect:
         serializedVersion: 2
-        x: 114
-        y: 360
-        width: 16
-        height: 27
+        x: 113
+        y: 359
+        width: 18
+        height: 29
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 7a3f19766b99746bca72d2008dc1caf0
-      internalID: 717593945
+      spriteID: 3d10a63253a496940800000000000000
+      internalID: 5289840829411230163
       vertices: []
       indices: 
       edges: []
@@ -604,19 +830,20 @@ TextureImporter:
       name: cat_fighter_updated_24
       rect:
         serializedVersion: 2
-        x: 164
-        y: 360
-        width: 20
-        height: 29
+        x: 163
+        y: 359
+        width: 22
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: dfb762d5c66ad4d36b2c0c0fda3e409e
-      internalID: -992359946
+      spriteID: f98e16e4e31669740800000000000000
+      internalID: 5158417343430387871
       vertices: []
       indices: 
       edges: []
@@ -625,19 +852,20 @@ TextureImporter:
       name: cat_fighter_updated_25
       rect:
         serializedVersion: 2
-        x: 215
-        y: 360
-        width: 18
-        height: 30
+        x: 214
+        y: 359
+        width: 20
+        height: 32
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: e3d0cfe636e41439094cd5be63c59cfc
-      internalID: 1219094251
+      spriteID: 57f8f3c36a8416df0800000000000000
+      internalID: -188789830560280715
       vertices: []
       indices: 
       edges: []
@@ -646,19 +874,20 @@ TextureImporter:
       name: cat_fighter_updated_26
       rect:
         serializedVersion: 2
-        x: 265
-        y: 360
-        width: 18
-        height: 30
+        x: 264
+        y: 359
+        width: 20
+        height: 32
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 8f6b71787a0f74678bab7dfde8d45f1e
-      internalID: -1728456831
+      spriteID: 45df872019b1a3f40800000000000000
+      internalID: 5708905787271216468
       vertices: []
       indices: 
       edges: []
@@ -667,19 +896,20 @@ TextureImporter:
       name: cat_fighter_updated_27
       rect:
         serializedVersion: 2
-        x: 317
-        y: 360
-        width: 16
-        height: 30
+        x: 316
+        y: 359
+        width: 18
+        height: 32
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 5c74c4ab6a31f4f3eb6ffc1c8a065104
-      internalID: -1120815575
+      spriteID: 1a6e55d11766a4970800000000000000
+      internalID: 8739910662875375265
       vertices: []
       indices: 
       edges: []
@@ -688,19 +918,20 @@ TextureImporter:
       name: cat_fighter_updated_28
       rect:
         serializedVersion: 2
-        x: 364
-        y: 360
-        width: 20
-        height: 30
+        x: 363
+        y: 359
+        width: 22
+        height: 32
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 1da1b2f45492745c881542f53cac266e
-      internalID: -1717723917
+      spriteID: 0e56068d5259a9950800000000000000
+      internalID: 6456637005565552096
       vertices: []
       indices: 
       edges: []
@@ -709,19 +940,20 @@ TextureImporter:
       name: cat_fighter_updated_29
       rect:
         serializedVersion: 2
-        x: 417
-        y: 360
-        width: 16
-        height: 30
+        x: 416
+        y: 359
+        width: 18
+        height: 32
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 712fe3dcf73c74916bd6ec15c8484c4f
-      internalID: 1720877894
+      spriteID: 03f6b22c2c9e3a940800000000000000
+      internalID: 5306341808663129904
       vertices: []
       indices: 
       edges: []
@@ -730,19 +962,20 @@ TextureImporter:
       name: cat_fighter_updated_30
       rect:
         serializedVersion: 2
-        x: 464
-        y: 361
-        width: 17
-        height: 30
+        x: 463
+        y: 360
+        width: 19
+        height: 32
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 411338e29bf8141548e41999b4329e6c
-      internalID: -2087764430
+      spriteID: 6245ff0b613b66960800000000000000
+      internalID: 7594954731647095846
       vertices: []
       indices: 
       edges: []
@@ -751,19 +984,20 @@ TextureImporter:
       name: cat_fighter_updated_31
       rect:
         serializedVersion: 2
-        x: 13
-        y: 311
-        width: 18
-        height: 30
+        x: 12
+        y: 310
+        width: 20
+        height: 32
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 9fb581f9a5586434281855dfcafed695
-      internalID: 1591581585
+      spriteID: 7d50ada34ccd36040800000000000000
+      internalID: 4639794776480810455
       vertices: []
       indices: 
       edges: []
@@ -772,19 +1006,20 @@ TextureImporter:
       name: cat_fighter_updated_32
       rect:
         serializedVersion: 2
-        x: 56
-        y: 309
-        width: 29
-        height: 26
+        x: 55
+        y: 308
+        width: 31
+        height: 28
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: ba7c50d04193c4b77a6337e392a91296
-      internalID: -1252240687
+      spriteID: 37af8d3f53010ee80800000000000000
+      internalID: -8151497501630203277
       vertices: []
       indices: 
       edges: []
@@ -793,19 +1028,20 @@ TextureImporter:
       name: cat_fighter_updated_33
       rect:
         serializedVersion: 2
-        x: 101
-        y: 327
-        width: 11
-        height: 4
+        x: 100
+        y: 326
+        width: 13
+        height: 6
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 1a2134b863041404095eb52f283ed0bd
-      internalID: 135366785
+      spriteID: 491c06055cc6e0330800000000000000
+      internalID: 3678997540321149332
       vertices: []
       indices: 
       edges: []
@@ -814,19 +1050,20 @@ TextureImporter:
       name: cat_fighter_updated_34
       rect:
         serializedVersion: 2
-        x: 113
-        y: 327
-        width: 5
-        height: 4
+        x: 112
+        y: 326
+        width: 7
+        height: 6
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 172114f8a82374da4acda6d0e9037ac7
-      internalID: -1286833475
+      spriteID: f170b7e8b478debe0800000000000000
+      internalID: -1446351146733336801
       vertices: []
       indices: 
       edges: []
@@ -835,19 +1072,20 @@ TextureImporter:
       name: cat_fighter_updated_35
       rect:
         serializedVersion: 2
-        x: 155
-        y: 311
-        width: 29
-        height: 17
+        x: 154
+        y: 310
+        width: 31
+        height: 19
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: d06621d76f1d74f7283bc4c543af1906
-      internalID: 1915059881
+      spriteID: 7f94bb22bb92b2d50800000000000000
+      internalID: 6713505553244178935
       vertices: []
       indices: 
       edges: []
@@ -856,19 +1094,20 @@ TextureImporter:
       name: cat_fighter_updated_36
       rect:
         serializedVersion: 2
-        x: 205
-        y: 310
-        width: 29
-        height: 22
+        x: 204
+        y: 309
+        width: 31
+        height: 24
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 8c04b84ba436c4551ab8f6fbdc5dd16f
-      internalID: -547257902
+      spriteID: 61c9f21a32cbae7b0800000000000000
+      internalID: -5194132359004316650
       vertices: []
       indices: 
       edges: []
@@ -877,19 +1116,20 @@ TextureImporter:
       name: cat_fighter_updated_37
       rect:
         serializedVersion: 2
-        x: 266
-        y: 310
-        width: 17
-        height: 27
+        x: 265
+        y: 309
+        width: 19
+        height: 29
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 5c7127c965f8f42c1908fc4398a218da
-      internalID: 1840192827
+      spriteID: f5fd8dd84a8cc7ea0800000000000000
+      internalID: -5873599204917977249
       vertices: []
       indices: 
       edges: []
@@ -898,19 +1138,20 @@ TextureImporter:
       name: cat_fighter_updated_38
       rect:
         serializedVersion: 2
-        x: 312
-        y: 310
-        width: 27
-        height: 28
+        x: 311
+        y: 309
+        width: 29
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 22114dda9c45942e1bd4f2833bd206ff
-      internalID: 485418781
+      spriteID: 8ecea7fab6b0b5e70800000000000000
+      internalID: 9104883628793064680
       vertices: []
       indices: 
       edges: []
@@ -919,19 +1160,20 @@ TextureImporter:
       name: cat_fighter_updated_39
       rect:
         serializedVersion: 2
-        x: 363
-        y: 310
-        width: 25
-        height: 28
+        x: 362
+        y: 309
+        width: 27
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 37eb94afac04744b79d69537dfd37bc7
-      internalID: -122764565
+      spriteID: be51545db7c5d2e60800000000000000
+      internalID: 7939103405052859883
       vertices: []
       indices: 
       edges: []
@@ -940,19 +1182,20 @@ TextureImporter:
       name: cat_fighter_updated_40
       rect:
         serializedVersion: 2
-        x: 414
-        y: 310
-        width: 23
-        height: 29
+        x: 413
+        y: 309
+        width: 25
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 692c1156615924cf0845651686a43dad
-      internalID: -195183584
+      spriteID: a676a28fa14882c10800000000000000
+      internalID: 2029016883497953130
       vertices: []
       indices: 
       edges: []
@@ -961,19 +1204,20 @@ TextureImporter:
       name: cat_fighter_updated_41
       rect:
         serializedVersion: 2
-        x: 465
-        y: 310
-        width: 21
-        height: 29
+        x: 464
+        y: 309
+        width: 23
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 7452a9d79c6d949ac8b7da82cec846bc
-      internalID: 1140259586
+      spriteID: 5dc78d1429c353a00800000000000000
+      internalID: 735560713012542677
       vertices: []
       indices: 
       edges: []
@@ -982,187 +1226,196 @@ TextureImporter:
       name: cat_fighter_updated_42
       rect:
         serializedVersion: 2
-        x: 105
-        y: 310
-        width: 29
-        height: 14
+        x: 104
+        y: 309
+        width: 31
+        height: 16
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: c5e8af36ccb0e42ab9f7b855003ee5d5
-      internalID: 892626367
+      spriteID: 54c39e746e2f0d9d0800000000000000
+      internalID: -2751432301460505531
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: cat_kick_1
+      name: cat_fighter_updated_43
       rect:
         serializedVersion: 2
-        x: 14
-        y: 260
-        width: 16
-        height: 29
+        x: 13
+        y: 259
+        width: 18
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 87161fbcd998b408591044863b76d01c
-      internalID: 1856982647
+      spriteID: ed276345a17bf88b0800000000000000
+      internalID: -5147694525351300386
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: cat_kick_2
+      name: cat_fighter_updated_44
       rect:
         serializedVersion: 2
-        x: 63
-        y: 260
-        width: 24
-        height: 29
+        x: 62
+        y: 259
+        width: 26
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: b4d6f1c5df6df40259dc84d7ea2595eb
-      internalID: 1621851709
+      spriteID: 41e953964646a15c0800000000000000
+      internalID: -4243969316418642412
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: cat_kick_3
+      name: cat_fighter_updated_45
       rect:
         serializedVersion: 2
-        x: 114
-        y: 260
-        width: 23
-        height: 29
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 05d5945dc109c4f2b9981e26df536125
-      internalID: 2098235686
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: cat_kick_4
-      rect:
-        serializedVersion: 2
-        x: 163
-        y: 260
+        x: 113
+        y: 259
         width: 25
-        height: 29
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 8927b84b6b5124a4b8e9074c52f74606
-      internalID: 124252860
+      spriteID: 68beeba2d1dcbe140800000000000000
+      internalID: 4750115757147220870
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: cat_kick_5
+      name: cat_fighter_updated_46
       rect:
         serializedVersion: 2
-        x: 214
-        y: 260
-        width: 24
-        height: 29
+        x: 162
+        y: 259
+        width: 27
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 6985db72c7cbd42be9c0d5e32c43374a
-      internalID: 576068438
+      spriteID: f051f0f79c5b3e960800000000000000
+      internalID: 7630142070720501007
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: cat_kick_6
+      name: cat_fighter_updated_47
       rect:
         serializedVersion: 2
-        x: 263
-        y: 260
-        width: 24
-        height: 29
+        x: 213
+        y: 259
+        width: 26
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 8623ddd22d72d465388310ac3c73010a
-      internalID: 466137182
+      spriteID: 5bc9277669b1e4a10800000000000000
+      internalID: 1895482825964166325
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: cat_kick_7
+      name: cat_fighter_updated_48
       rect:
         serializedVersion: 2
-        x: 314
-        y: 260
-        width: 23
-        height: 29
+        x: 262
+        y: 259
+        width: 26
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 4da56cfd2e13f4e808ac1e3637f4642d
-      internalID: 1291878117
+      spriteID: 265119d28b8131de0800000000000000
+      internalID: -1363719082845596318
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: cat_kick_8
+      name: cat_fighter_updated_49
       rect:
         serializedVersion: 2
-        x: 363
-        y: 260
-        width: 17
-        height: 29
+        x: 313
+        y: 259
+        width: 25
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: cb42340152e2d4a9eaa466f7fdfb909e
-      internalID: 1177342240
+      spriteID: c64fa2ecf9a3ecc80800000000000000
+      internalID: -8300632605164112788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat_fighter_updated_50
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 259
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf05e09f4cd5c7be0800000000000000
+      internalID: -1478203477110927108
       vertices: []
       indices: 
       edges: []
@@ -1171,40 +1424,42 @@ TextureImporter:
       name: cat_fighter_updated_51
       rect:
         serializedVersion: 2
-        x: 411
-        y: 260
-        width: 17
-        height: 29
+        x: 410
+        y: 259
+        width: 19
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: cb0b5bf2957a34c96877df9379b942a3
-      internalID: -1729263108
+      spriteID: ad8ba55a90cbbded0800000000000000
+      internalID: -2388108427775002406
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: cat_kick_9
+      name: cat_fighter_updated_52
       rect:
         serializedVersion: 2
-        x: 463
-        y: 260
-        width: 22
-        height: 29
+        x: 462
+        y: 259
+        width: 24
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 790ff293241bd4ddc99add3c52920257
-      internalID: 66428944
+      spriteID: c8ad320636f4ebf00800000000000000
+      internalID: 1134431444377262732
       vertices: []
       indices: 
       edges: []
@@ -1213,19 +1468,20 @@ TextureImporter:
       name: cat_fighter_updated_53
       rect:
         serializedVersion: 2
-        x: 12
-        y: 210
-        width: 26
-        height: 27
+        x: 11
+        y: 209
+        width: 28
+        height: 29
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 0b63269b71b66436485b4ae3425d2289
-      internalID: 272869143
+      spriteID: 85a249d2eda214e30800000000000000
+      internalID: 4485913837573515864
       vertices: []
       indices: 
       edges: []
@@ -1234,19 +1490,20 @@ TextureImporter:
       name: cat_fighter_updated_54
       rect:
         serializedVersion: 2
-        x: 62
-        y: 210
-        width: 26
-        height: 27
+        x: 61
+        y: 209
+        width: 28
+        height: 29
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: af770af2e3baf4e3fbf34696be4de32f
-      internalID: 1686038828
+      spriteID: 7fe8cb3513a1c12e0800000000000000
+      internalID: -2153817722629353737
       vertices: []
       indices: 
       edges: []
@@ -1255,19 +1512,20 @@ TextureImporter:
       name: cat_fighter_updated_55
       rect:
         serializedVersion: 2
-        x: 114
-        y: 210
-        width: 17
-        height: 29
+        x: 113
+        y: 209
+        width: 19
+        height: 31
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 1bd91382d8f2940e38e9ed1af589ca15
-      internalID: -1973949496
+      spriteID: 91449d4d7d6037410800000000000000
+      internalID: 1473529027139027993
       vertices: []
       indices: 
       edges: []
@@ -1276,19 +1534,20 @@ TextureImporter:
       name: cat_fighter_updated_56
       rect:
         serializedVersion: 2
-        x: 164
-        y: 210
-        width: 23
-        height: 28
+        x: 163
+        y: 209
+        width: 25
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: f39be6e0d1c3e4416bcf32f3dc24f428
-      internalID: -1942243027
+      spriteID: 166eeca9a159491f0800000000000000
+      internalID: -1039041672516802975
       vertices: []
       indices: 
       edges: []
@@ -1297,19 +1556,20 @@ TextureImporter:
       name: cat_fighter_updated_57
       rect:
         serializedVersion: 2
-        x: 214
-        y: 210
-        width: 19
-        height: 28
+        x: 213
+        y: 209
+        width: 21
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 5b18ce6ef32a0416bbc2f03f2f84abe4
-      internalID: 70054235
+      spriteID: fd88d4e950e1e53c0800000000000000
+      internalID: -4369021579023251233
       vertices: []
       indices: 
       edges: []
@@ -1318,19 +1578,20 @@ TextureImporter:
       name: cat_fighter_updated_58
       rect:
         serializedVersion: 2
-        x: 265
-        y: 210
-        width: 16
-        height: 26
+        x: 264
+        y: 209
+        width: 18
+        height: 28
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 588b671532f764ced943eb605392d8ca
-      internalID: 733089422
+      spriteID: dadd951ef9451da20800000000000000
+      internalID: 3085340265382796717
       vertices: []
       indices: 
       edges: []
@@ -1339,19 +1600,20 @@ TextureImporter:
       name: cat_fighter_updated_59
       rect:
         serializedVersion: 2
-        x: 307
-        y: 210
-        width: 26
-        height: 25
+        x: 306
+        y: 209
+        width: 28
+        height: 27
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 8191eb98efa5047edb95fbbe6a1ab0f2
-      internalID: -443488719
+      spriteID: fcb3ab970a31c61c0800000000000000
+      internalID: -4509207546946765873
       vertices: []
       indices: 
       edges: []
@@ -1360,19 +1622,20 @@ TextureImporter:
       name: cat_fighter_updated_60
       rect:
         serializedVersion: 2
-        x: 353
-        y: 210
-        width: 30
-        height: 25
+        x: 352
+        y: 209
+        width: 32
+        height: 27
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 091e22ffbb07e403d94a85871bdabfaf
-      internalID: -852062469
+      spriteID: c0da7db386d29b730800000000000000
+      internalID: 4015290468481346828
       vertices: []
       indices: 
       edges: []
@@ -1381,19 +1644,20 @@ TextureImporter:
       name: cat_fighter_updated_61
       rect:
         serializedVersion: 2
-        x: 405
-        y: 210
-        width: 33
-        height: 28
+        x: 404
+        y: 209
+        width: 35
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: c05d06771cef9400d9dd4bd0a1268111
-      internalID: -1789616050
+      spriteID: a033d5a134cfb3c10800000000000000
+      internalID: 2034497021823234826
       vertices: []
       indices: 
       edges: []
@@ -1402,97 +1666,101 @@ TextureImporter:
       name: cat_fighter_updated_62
       rect:
         serializedVersion: 2
-        x: 466
-        y: 210
-        width: 19
-        height: 28
+        x: 465
+        y: 209
+        width: 21
+        height: 30
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 20210a75f5ed841cd8d7fdc5394ecb7e
-      internalID: -896685937
+      spriteID: c94cea2d4dcc1cdb0800000000000000
+      internalID: -4773308915596213092
       vertices: []
       indices: 
       edges: []
       weights: []
     outline: []
+    customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
     edges: []
     weights: []
     secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
     nameFileIdTable:
-      cat_fighter_updated_0: -1063133488
-      cat_fighter_updated_1: 817525774
-      cat_fighter_updated_10: -109198397
-      cat_fighter_updated_11: 1176388035
-      cat_fighter_updated_12: 1148029052
-      cat_fighter_updated_13: 1416488843
-      cat_fighter_updated_14: -735911796
-      cat_fighter_updated_15: -1841226168
-      cat_fighter_updated_16: 464282950
-      cat_fighter_updated_17: -1140167552
-      cat_fighter_updated_18: 1889013224
-      cat_fighter_updated_19: -97227846
-      cat_fighter_updated_2: 1706782038
-      cat_fighter_updated_20: 753433801
-      cat_fighter_updated_21: -529921968
-      cat_fighter_updated_22: -1661095851
-      cat_fighter_updated_23: 717593945
-      cat_fighter_updated_24: -992359946
-      cat_fighter_updated_25: 1219094251
-      cat_fighter_updated_26: -1728456831
-      cat_fighter_updated_27: -1120815575
-      cat_fighter_updated_28: -1717723917
-      cat_fighter_updated_29: 1720877894
-      cat_fighter_updated_30: -2087764430
-      cat_fighter_updated_31: 1591581585
-      cat_fighter_updated_32: -1252240687
-      cat_fighter_updated_33: 135366785
-      cat_fighter_updated_34: -1286833475
-      cat_fighter_updated_35: 1915059881
-      cat_fighter_updated_36: -547257902
-      cat_fighter_updated_37: 1840192827
-      cat_fighter_updated_38: 485418781
-      cat_fighter_updated_39: -122764565
-      cat_fighter_updated_40: -195183584
-      cat_fighter_updated_41: 1140259586
-      cat_fighter_updated_42: 892626367
-      cat_fighter_updated_51: -1729263108
-      cat_fighter_updated_53: 272869143
-      cat_fighter_updated_54: 1686038828
-      cat_fighter_updated_55: -1973949496
-      cat_fighter_updated_56: -1942243027
-      cat_fighter_updated_57: 70054235
-      cat_fighter_updated_58: 733089422
-      cat_fighter_updated_59: -443488719
-      cat_fighter_updated_6: 430903043
-      cat_fighter_updated_60: -852062469
-      cat_fighter_updated_61: -1789616050
-      cat_fighter_updated_62: -896685937
-      cat_fighter_updated_8: 1732786496
-      cat_fighter_updated_9: 1778590561
-      cat_jumping: -134689554
-      cat_kick_1: 1856982647
-      cat_kick_2: 1621851709
-      cat_kick_3: 2098235686
-      cat_kick_4: 124252860
-      cat_kick_5: 576068438
-      cat_kick_6: 466137182
-      cat_kick_7: 1291878117
-      cat_kick_8: 1177342240
-      cat_kick_9: 66428944
-      cat_walk_1: 1478358011
-      cat_walk_2: 376300268
-      cat_walk_3: -67948563
+      cat_fighter_updated_0: 7928624671666114862
+      cat_fighter_updated_1: 6273180397017853670
+      cat_fighter_updated_10: -4411970383515766776
+      cat_fighter_updated_11: 5188143789535923953
+      cat_fighter_updated_12: -6518805592546128382
+      cat_fighter_updated_13: -5283862685104980754
+      cat_fighter_updated_14: 6906977249526298169
+      cat_fighter_updated_15: 7345066049337132908
+      cat_fighter_updated_16: -961691283634793441
+      cat_fighter_updated_17: 71883968252828500
+      cat_fighter_updated_18: 2612601826636135145
+      cat_fighter_updated_19: -680616017320357113
+      cat_fighter_updated_2: -3264231662925968112
+      cat_fighter_updated_20: 5405765303886572928
+      cat_fighter_updated_21: -8445228184987307986
+      cat_fighter_updated_22: -5097101682895550845
+      cat_fighter_updated_23: 5289840829411230163
+      cat_fighter_updated_24: 5158417343430387871
+      cat_fighter_updated_25: -188789830560280715
+      cat_fighter_updated_26: 5708905787271216468
+      cat_fighter_updated_27: 8739910662875375265
+      cat_fighter_updated_28: 6456637005565552096
+      cat_fighter_updated_29: 5306341808663129904
+      cat_fighter_updated_3: 4512302515260539533
+      cat_fighter_updated_30: 7594954731647095846
+      cat_fighter_updated_31: 4639794776480810455
+      cat_fighter_updated_32: -8151497501630203277
+      cat_fighter_updated_33: 3678997540321149332
+      cat_fighter_updated_34: -1446351146733336801
+      cat_fighter_updated_35: 6713505553244178935
+      cat_fighter_updated_36: -5194132359004316650
+      cat_fighter_updated_37: -5873599204917977249
+      cat_fighter_updated_38: 9104883628793064680
+      cat_fighter_updated_39: 7939103405052859883
+      cat_fighter_updated_4: 8532949621997742319
+      cat_fighter_updated_40: 2029016883497953130
+      cat_fighter_updated_41: 735560713012542677
+      cat_fighter_updated_42: -2751432301460505531
+      cat_fighter_updated_43: -5147694525351300386
+      cat_fighter_updated_44: -4243969316418642412
+      cat_fighter_updated_45: 4750115757147220870
+      cat_fighter_updated_46: 7630142070720501007
+      cat_fighter_updated_47: 1895482825964166325
+      cat_fighter_updated_48: -1363719082845596318
+      cat_fighter_updated_49: -8300632605164112788
+      cat_fighter_updated_5: 7505445271287996668
+      cat_fighter_updated_50: -1478203477110927108
+      cat_fighter_updated_51: -2388108427775002406
+      cat_fighter_updated_52: 1134431444377262732
+      cat_fighter_updated_53: 4485913837573515864
+      cat_fighter_updated_54: -2153817722629353737
+      cat_fighter_updated_55: 1473529027139027993
+      cat_fighter_updated_56: -1039041672516802975
+      cat_fighter_updated_57: -4369021579023251233
+      cat_fighter_updated_58: 3085340265382796717
+      cat_fighter_updated_59: -4509207546946765873
+      cat_fighter_updated_6: -1233364719833264465
+      cat_fighter_updated_60: 4015290468481346828
+      cat_fighter_updated_61: 2034497021823234826
+      cat_fighter_updated_62: -4773308915596213092
+      cat_fighter_updated_7: -7301018348856016266
+      cat_fighter_updated_8: -4727685973102535443
+      cat_fighter_updated_9: 3487936111999082937
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
